@@ -32,6 +32,8 @@ Por ejemplo si el usuario escoge 'Nuclear' (opción 3) se le mostrarán los dato
 
 <img width="212" alt="image" src="https://github.com/aigora/tw_E10X_2022_2023-chamartin-15/assets/80524709/8e7367ed-9ecd-4f22-a68d-8f6e46b927d5">
 
+(El bloc de notas con los resultados tiene el nombre de 'resultados' y se aloja en la misma carpeta en la que estña el programa).
+
 _En el caso de elegir POR FECHA:_ 
 
 Se le pedirá al ususario que introduzca el mes y el año, por ejemplo se selecciona mayo (5 ó 05) de 2022:
